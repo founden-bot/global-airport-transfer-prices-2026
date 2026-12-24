@@ -4,21 +4,29 @@
 **Live auto-updating open dataset:** [https://roboride.cc/data](https://roboride.cc/data)  
 **Live read-only MCP Server (AI Assistants):** `https://roboride.cc/api/mcp` ([Discovery Card](https://roboride.cc/.well-known/mcp.json) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=roboride))  
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
-**Snapshot Date:** December 13, 2026
+**Last Verified Update:** December 24, 2026
+
+## December 24, 2026 Coverage Expansion
+
+- **63 global cities & 73 airports:** Live robotaxi zone maps and terminal pickup rules at [roboride.cc/cities](https://roboride.cc/cities) and [roboride.cc/airports](https://roboride.cc/airports).
+- **50 airport lounge day-pass hubs:** Pay-per-visit lounge coverage (no membership required) at [roboride.cc/lounges](https://roboride.cc/lounges).
+- **Waymo capacity & airport luggage benchmarks:** CPUC trip-size distributions and trunk rules in [How Many People Fit in a Waymo](https://roboride.cc/blog/how-many-people-fit-in-a-waymo) and [Waymo Luggage Capacity](https://roboride.cc/blog/waymo-airport-luggage-capacity-ski-golf-bags-holiday-2026).
+- **Winter 2026-27 ski transfers & deals:** 127+ Alpine, Canadian, and US ski airport routes at [roboride.cc/ski-transfers](https://roboride.cc/ski-transfers) and verified reader codes at [roboride.cc/deals](https://roboride.cc/deals).
+- **Partner & open data hub:** [roboride.cc/partners](https://roboride.cc/partners) · [roboride.cc/data](https://roboride.cc/data)
 
 ## Dataset Summary
 
-This open dataset compiled by **[Roboride.cc](https://roboride.cc)** tracks verified commercial autonomous ride-hailing (robotaxi) operations and airport ground-transport transfer prices across **45 global cities** (22 live commercial robotaxi markets) and **55 major airports** (8 with active autonomous airport pickup; 31 with sourced pre-booked private airport transfer sedan fares), alongside **77 detailed airport & city ground-transport guides**.
+This open dataset compiled by **[Roboride.cc](https://roboride.cc)** tracks verified commercial autonomous ride-hailing (robotaxi) operations and airport ground-transport transfer prices across **63 global cities** and **73 airports** (22 live commercial robotaxi markets) and **55 major airports** (8 with active autonomous airport pickup; 31 with sourced pre-booked private airport transfer sedan fares), alongside **77 detailed airport & city ground-transport guides**.
 
 Every row is verified directly against primary operator help pages (Waymo, Tesla Robotaxi, Zoox, Apollo Go, WeRide, Verne, May Mobility), official airport authority pickup pages, municipal taxi fare cards, and published partner transfer tariffs.
 
 ## Included Files
 
-1. `robotaxi-cities-2026.csv` — 45 cities with active operators, driverless vs. supervised modes, Waymo invite-code status, freeway eligibility, airport codes, verification dates, and canonical city comparison URLs.
-2. `robotaxi-airports-transfers-2026.csv` — 55 major airports worldwide with robotaxi curb status (`curbside-live`, `sky-train-or-offsite`, `testing`, `not-available`), exact terminal/curb/AirTrain pickup locations, sourced pre-booked sedan transfer prices, and canonical airport page URLs.
-3. `robotaxi-coverage-2026.json` — Complete structured JSON mirror of the live Roboride.cc open-data API.
-4. `airport-transfer-guides-2026.csv` — Index of 77 verified 2026 airport-to-downtown, cruise-port, theme-park, and robotaxi traveler guides on Roboride.cc.
-5. `datapackage.json` & `CITATION.cff` — Frictionless Data Package schema and citation metadata.
+1. `robotaxi-cities-2026.csv`  -  45 cities with active operators, driverless vs. supervised modes, Waymo invite-code status, freeway eligibility, airport codes, verification dates, and canonical city comparison URLs.
+2. `robotaxi-airports-transfers-2026.csv`  -  55 major airports worldwide with robotaxi curb status (`curbside-live`, `sky-train-or-offsite`, `testing`, `not-available`), exact terminal/curb/AirTrain pickup locations, sourced pre-booked sedan transfer prices, and canonical airport page URLs.
+3. `robotaxi-coverage-2026.json`  -  Complete structured JSON mirror of the live Roboride.cc open-data API.
+4. `airport-transfer-guides-2026.csv`  -  Index of 77 verified 2026 airport-to-downtown, cruise-port, theme-park, and robotaxi traveler guides on Roboride.cc.
+5. `datapackage.json` & `CITATION.cff`  -  Frictionless Data Package schema and citation metadata.
 
 ## Airports with Active Autonomous Pickup (December 2026)
 
