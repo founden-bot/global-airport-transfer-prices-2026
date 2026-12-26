@@ -1,5 +1,7 @@
 # Global Robotaxi Service Areas, Airport Curbside Pickup Rules & Airport Transfer Prices (December 2026)
 
+> **New for Jan–Mar 2027:** See **[2027 US Robotaxi Service-Area Maps & 6-Hub City Trip Guide](./2027-US-ROBOTAXI-CITY-MAPS.md)** (San Francisco, Phoenix, Los Angeles, Austin, Miami, and Las Vegas / CES 2027 visual Waymo, Tesla & Zoox zone maps, airport curb rules, and live [2027 itineraries](https://roboride.cc/itineraries)).
+
 **Live interactive map & comparison engine:** [https://roboride.cc](https://roboride.cc)  
 **Live auto-updating open dataset:** [https://roboride.cc/data](https://roboride.cc/data)  
 **Live read-only MCP Server (AI Assistants):** `https://roboride.cc/api/mcp` ([Discovery Card](https://roboride.cc/.well-known/mcp.json) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=roboride))  
