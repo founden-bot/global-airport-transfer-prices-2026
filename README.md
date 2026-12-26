@@ -6,6 +6,15 @@
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
 **Last Verified Update:** December 24, 2026
 
+## December 26, 2026 — Q1 2027 US Conventions, Live Transfer Calculator & 7-Language CES 2027 Corridors
+
+- **2027 US Conventions Arrival Hub (13 Q1 Events):** [roboride.cc/conventions](https://roboride.cc/conventions) (CES 2027 Las Vegas, JPM Healthcare, SHOT Show, World of Concrete, Barrett-Jackson, WM Phoenix Open, Super Bowl LXI, GDC, SXSW, RSAC, Miami Boat Show & Ultra)
+- **Interactive Transfer vs. Rideshare & Robotaxi Calculator:** [roboride.cc/airport-transfer-calculator](https://roboride.cc/airport-transfer-calculator)
+- **Permanent Open-Data Archives (CC BY 4.0):** **Zenodo DOI:** [10.5281/zenodo.25645923](https://doi.org/10.5281/zenodo.25645923)
+- **2027 CC BY 4.0 Files in this Repo:** [`data/us-airport-robotaxi-2027.csv`](data/us-airport-robotaxi-2027.csv), [`data/us-airport-robotaxi-2027.json`](data/us-airport-robotaxi-2027.json), [`data/conventions-2027-transfers.csv`](data/conventions-2027-transfers.csv), [`data/conventions-2027-transfers.json`](data/conventions-2027-transfers.json), and [`CES-2027-MULTILINGUAL-CORRIDORS.md`](CES-2027-MULTILINGUAL-CORRIDORS.md) (EN, DE, FR, ES, JA, KO, ZH)
+- **Korean Hub Launched:** [roboride.cc/ko](https://roboride.cc/ko) · [CES 2027 KO](https://roboride.cc/ko/ces-2027-las-vegas-gonghang-lvcc-taxi-shuttle-uber)
+
+
 ## December 24, 2026 Coverage Expansion
 
 - **63 global cities & 73 airports:** Live robotaxi zone maps and terminal pickup rules at [roboride.cc/cities](https://roboride.cc/cities) and [roboride.cc/airports](https://roboride.cc/airports).
