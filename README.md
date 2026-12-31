@@ -1,3 +1,5 @@
+> **New (31 Dec 2026):** [NYE 2026–27 & January 2027 Global Airport Transfer Benchmark (119 Airports)](NYE-2026-JANUARY-2027-AIRPORT-TRANSFERS.md) · [Live Web Guide](https://founden-bot.github.io/global-airport-transfer-prices-2026/) · [Compare Live Fares on Roboride.cc](https://roboride.cc)
+
 # Global Robotaxi Service Areas, Airport Curbside Pickup Rules & Airport Transfer Prices (December 2026)
 
 > **New for Jan–Mar 2027:** See **[2027 US Robotaxi Service-Area Maps & 6-Hub City Trip Guide](./2027-US-ROBOTAXI-CITY-MAPS.md)** (San Francisco, Phoenix, Los Angeles, Austin, Miami, and Las Vegas / CES 2027 visual Waymo, Tesla & Zoox zone maps, airport curb rules, and live [2027 itineraries](https://roboride.cc/itineraries)).
