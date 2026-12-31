@@ -1,0 +1,120 @@
+airport_code,destination,provider,vehicle,max_passengers,price_from,currency,verified_date,compare_url
+JFK,City Center,Welcome Pickups,sedan,3,99.0,USD,2026-12-23,https://roboride.cc/airports/jfk
+LGA,Manhattan,Welcome Pickups,sedan,3,112.0,USD,2026-12-23,https://roboride.cc/airports/lga
+EWR,Manhattan,Welcome Pickups,sedan,3,98.0,USD,2026-12-23,https://roboride.cc/airports/ewr
+LAX,the city center,Welcome Pickups,sedan,3,75.0,USD,2026-12-31,https://roboride.cc/airports/lax
+SFO,the city center,Welcome Pickups,sedan,3,64.0,USD,2026-12-31,https://roboride.cc/airports/sfo
+SJC,downtown,Welcome Pickups,sedan,3,71.0,USD,2026-12-23,https://roboride.cc/airports/sjc
+LAS,the Strip,Welcome Pickups,sedan,3,33.0,USD,2026-12-31,https://roboride.cc/airports/las
+MIA,the city center,Welcome Pickups,sedan,3,103.0,USD,2026-12-31,https://roboride.cc/airports/mia
+MCO,the city center,Welcome Pickups,sedan,4,65.0,USD,2026-12-23,https://roboride.cc/airports/mco
+AUS,the city center,Welcome Pickups,sedan,3,98.0,USD,2026-12-31,https://roboride.cc/airports/aus
+DFW,the city center,Welcome Pickups,sedan,3,60.0,USD,2026-12-23,https://roboride.cc/airports/dfw
+IAH,the city center,Welcome Pickups,sedan,3,94.0,USD,2026-12-23,https://roboride.cc/airports/iah
+ATL,downtown,Welcome Pickups,sedan,3,67.0,USD,2026-12-23,https://roboride.cc/airports/atl
+DEN,the city center,Welcome Pickups,sedan,4,88.0,USD,2026-12-23,https://roboride.cc/airports/den
+ORD,the city center,Welcome Pickups,sedan,3,90.0,USD,2026-12-23,https://roboride.cc/airports/ord
+BOS,the city center,Welcome Pickups,sedan,3,94.0,USD,2026-12-23,https://roboride.cc/airports/bos
+IAD,the city center,Welcome Pickups,sedan,3,110.0,USD,2026-12-23,https://roboride.cc/airports/iad
+DCA,downtown,Welcome Pickups,sedan,3,72.0,USD,2026-12-23,https://roboride.cc/airports/dca
+SEA,the city center,Welcome Pickups,sedan,3,75.0,USD,2026-12-23,https://roboride.cc/airports/sea
+BNA,the city center,Welcome Pickups,minivan,6,110.0,USD,2026-12-23,https://roboride.cc/airports/bna
+SAT,the city center,Welcome Pickups,sedan,3,95.0,USD,2026-12-23,https://roboride.cc/airports/sat
+SAN,the city center,Welcome Pickups,sedan,3,72.0,USD,2026-12-23,https://roboride.cc/airports/san
+BWI,the city center,Welcome Pickups,sedan,3,89.0,USD,2026-12-23,https://roboride.cc/airports/bwi
+HNL,Waikiki Beach,Welcome Pickups,sedan,3,38.0,USD,2026-12-23,https://roboride.cc/airports/hnl
+MSP,the city center,Welcome Pickups,sedan,3,110.0,USD,2026-12-23,https://roboride.cc/airports/msp
+MSY,downtown,Welcome Pickups,sedan,3,79.0,USD,2026-12-23,https://roboride.cc/airports/msy
+TPA,downtown,Welcome Pickups,sedan,3,69.0,USD,2026-12-23,https://roboride.cc/airports/tpa
+AUH,the city center,Welcome Pickups,sedan,3,35.0,EUR,2026-12-23,https://roboride.cc/airports/auh
+AMS,the city center,Welcome Pickups,sedan,4,52.0,EUR,2026-12-23,https://roboride.cc/airports/ams
+DXB,the city center,Welcome Pickups,sedan,4,25.0,EUR,2026-12-23,https://roboride.cc/airports/dxb
+LHR,the city center,Welcome Pickups,sedan,3,63.0,GBP,2026-12-23,https://roboride.cc/airports/lhr
+LGW,the city center,Welcome Pickups,sedan,3,125.0,GBP,2026-12-23,https://roboride.cc/airports/lgw
+STN,Central London,Welcome Pickups,sedan,3,129.0,GBP,2026-12-23,https://roboride.cc/airports/stn
+LTN,Central London,Welcome Pickups,sedan,3,107.0,GBP,2026-12-23,https://roboride.cc/airports/ltn
+MAN,the city center,Welcome Pickups,sedan,4,54.0,GBP,2026-12-23,https://roboride.cc/airports/man
+EDI,the city center,Welcome Pickups,sedan,4,52.0,GBP,2026-12-23,https://roboride.cc/airports/edi
+DUB,the city center,Welcome Pickups,sedan,3,61.0,EUR,2026-12-23,https://roboride.cc/airports/dub
+SIN,the city center,Welcome Pickups,sedan,3,35.0,EUR,2026-12-23,https://roboride.cc/airports/sin
+HND,the city center,Welcome Pickups,sedan,4,87.0,EUR,2026-12-23,https://roboride.cc/airports/hnd
+WUH,the city center,Welcome Pickups,sedan,4,29.0,EUR,2026-12-23,https://roboride.cc/airports/wuh
+CDG,the city center,Welcome Pickups,sedan,4,73.0,EUR,2026-12-23,https://roboride.cc/airports/cdg
+MAD,the city center,Welcome Pickups,sedan,4,40.0,EUR,2026-12-23,https://roboride.cc/airports/mad
+BCN,the city center,Welcome Pickups,sedan,4,42.0,EUR,2026-12-23,https://roboride.cc/airports/bcn
+FCO,the city center,Welcome Pickups,sedan,3,70.0,EUR,2026-12-23,https://roboride.cc/airports/fco
+ORY,the city center,Welcome Pickups,sedan,4,55.0,EUR,2026-12-23,https://roboride.cc/airports/ory
+GVA,the city center,Welcome Pickups,sedan,3,59.0,EUR,2026-12-23,https://roboride.cc/airports/gva
+ZRH,the city center,Welcome Pickups,sedan,3,73.0,EUR,2026-12-23,https://roboride.cc/airports/zrh
+INN,the city center,Welcome Pickups,sedan,3,36.0,EUR,2026-12-23,https://roboride.cc/airports/inn
+SZG,the city center,Welcome Pickups,sedan,3,42.0,EUR,2026-12-23,https://roboride.cc/airports/szg
+VRN,the city center,Welcome Pickups,sedan,3,56.0,EUR,2026-12-23,https://roboride.cc/airports/vrn
+TRN,the city center,Welcome Pickups,sedan,3,55.0,EUR,2026-12-23,https://roboride.cc/airports/trn
+MXP,the city center,Welcome Pickups,sedan,3,125.0,EUR,2026-12-23,https://roboride.cc/airports/mxp
+VCE,Piazzale Roma,Welcome Pickups,sedan,3,58.0,EUR,2026-12-23,https://roboride.cc/airports/vce
+NCE,the city center,Welcome Pickups,sedan,3,35.0,EUR,2026-12-26,https://roboride.cc/airports/nce
+BKK,the city center,Welcome Pickups,sedan,5,30.0,EUR,2026-12-26,https://roboride.cc/airports/bkk
+ACE,the city center,Welcome Pickups,sedan,3,35.0,EUR,2026-12-26,https://roboride.cc/airports/ace
+LPA,the city center,Welcome Pickups,sedan,3,56.0,EUR,2026-12-26,https://roboride.cc/airports/lpa
+FNC,Funchal,Welcome Pickups,sedan,3,30.0,EUR,2026-12-26,https://roboride.cc/airports/fnc
+RAK,the city center,Welcome Pickups,sedan,4,19.0,EUR,2026-12-26,https://roboride.cc/airports/rak
+IST,the city center,Welcome Pickups,sedan,3,30.3,EUR,2026-12-26,https://roboride.cc/airports/ist
+ATH,the city center,Welcome Pickups,sedan,4,56.0,EUR,2026-12-26,https://roboride.cc/airports/ath
+LIS,the city center,Welcome Pickups,sedan,3,27.0,EUR,2026-12-26,https://roboride.cc/airports/lis
+FAO,Faro's center,Welcome Pickups,sedan,4,11.0,EUR,2026-12-26,https://roboride.cc/airports/fao
+PRG,the city center,Welcome Pickups,sedan,4,33.0,EUR,2026-12-26,https://roboride.cc/airports/prg
+BUD,the city center,Welcome Pickups,sedan,4,54.0,EUR,2026-12-26,https://roboride.cc/airports/bud
+PMI,Palma,Welcome Pickups,sedan,4,62.0,EUR,2026-12-26,https://roboride.cc/airports/pmi
+OPO,the city center,Welcome Pickups,sedan,4,26.0,EUR,2026-12-26,https://roboride.cc/airports/opo
+AYT,the city center,Welcome Pickups,sedan,4,24.0,EUR,2026-12-26,https://roboride.cc/airports/ayt
+SYD,the city center,Welcome Pickups,sedan,3,65.0,EUR,2026-12-26,https://roboride.cc/airports/syd
+MEL,the city center,Welcome Pickups,sedan,3,65.0,EUR,2026-12-26,https://roboride.cc/airports/mel
+CPT,the city center,Welcome Pickups,sedan,4,25.0,EUR,2026-12-26,https://roboride.cc/airports/cpt
+ICN,the city center,Welcome Pickups,sedan,3,98.0,EUR,2026-12-26,https://roboride.cc/airports/icn
+CAI,the city center,Welcome Pickups,sedan,3,23.0,EUR,2026-12-26,https://roboride.cc/airports/cai
+FRA,the city center,Welcome Pickups,sedan,4,35.0,EUR,2026-12-26,https://roboride.cc/airports/fra
+JTR,Fira,Welcome Pickups,sedan,4,35.0,EUR,2026-12-26,https://roboride.cc/airports/jtr
+MEX,Centro,Welcome Pickups,sedan,3,27.0,EUR,2026-12-26,https://roboride.cc/airports/mex
+AKL,the city center,Welcome Pickups,sedan,3,69.0,EUR,2026-12-26,https://roboride.cc/airports/akl
+KUL,the city center,Welcome Pickups,sedan,3,25.0,EUR,2026-12-26,https://roboride.cc/airports/kul
+BER,the city center,Welcome Pickups,sedan,3,61.0,EUR,2026-12-26,https://roboride.cc/airports/ber
+ARN,the city center,Welcome Pickups,sedan,3,79.0,EUR,2026-12-26,https://roboride.cc/airports/arn
+OSL,the city center,Welcome Pickups,sedan,4,111.0,EUR,2026-12-26,https://roboride.cc/airports/osl
+KIX,the city center,Welcome Pickups,sedan,4,114.0,EUR,2026-12-26,https://roboride.cc/airports/kix
+ALC,the city center,Welcome Pickups,sedan,4,38.0,EUR,2026-12-26,https://roboride.cc/airports/alc
+VLC,the city center,Welcome Pickups,sedan,3,25.0,EUR,2026-12-26,https://roboride.cc/airports/vlc
+MLA,Valletta,Welcome Pickups,sedan,3,22.0,EUR,2026-12-26,https://roboride.cc/airports/mla
+CTA,the city center,Welcome Pickups,sedan,3,32.0,EUR,2026-12-26,https://roboride.cc/airports/cta
+DBV,the old town,Welcome Pickups,sedan,3,40.0,EUR,2026-12-26,https://roboride.cc/airports/dbv
+SPU,the city center,Welcome Pickups,sedan,3,40.0,EUR,2026-12-26,https://roboride.cc/airports/spu
+FLR,the city center,Welcome Pickups,sedan,3,59.0,EUR,2026-12-26,https://roboride.cc/airports/flr
+HEL,the city center,Welcome Pickups,sedan,4,53.0,EUR,2026-12-26,https://roboride.cc/airports/hel
+DPS,Ubud,Welcome Pickups,sedan,4,34.0,EUR,2026-12-26,https://roboride.cc/airports/dps
+DOH,the city center,Welcome Pickups,sedan,3,35.0,EUR,2026-12-26,https://roboride.cc/airports/doh
+IBZ,the city center,Welcome Pickups,sedan,3,90.0,EUR,2026-12-26,https://roboride.cc/airports/ibz
+CFU,the city center,Welcome Pickups,sedan,4,29.0,EUR,2026-12-26,https://roboride.cc/airports/cfu
+HAN,the city center,Welcome Pickups,sedan,3,19.0,EUR,2026-12-26,https://roboride.cc/airports/han
+GIG,the city center,Welcome Pickups,sedan,3,23.0,EUR,2026-12-26,https://roboride.cc/airports/gig
+GRU,the city center,Welcome Pickups,sedan,3,50.0,EUR,2026-12-26,https://roboride.cc/airports/gru
+EZE,the city center,Welcome Pickups,sedan,3,40.0,EUR,2026-12-26,https://roboride.cc/airports/eze
+KBV,Krabi Town,Welcome Pickups,sedan,3,14.0,EUR,2026-12-26,https://roboride.cc/airports/kbv
+USM,Chaweng,Welcome Pickups,sedan,3,18.0,EUR,2026-12-26,https://roboride.cc/airports/usm
+MNL,the city center,Welcome Pickups,sedan,3,24.0,EUR,2026-12-26,https://roboride.cc/airports/mnl
+MRS,the city center,Welcome Pickups,sedan,3,60.0,EUR,2026-12-26,https://roboride.cc/airports/mrs
+HAM,the city center,Welcome Pickups,sedan,3,69.0,EUR,2026-12-26,https://roboride.cc/airports/ham
+DUS,the city center,Welcome Pickups,sedan,3,60.0,EUR,2026-12-26,https://roboride.cc/airports/dus
+TLL,the city center,Welcome Pickups,sedan,3,23.0,EUR,2026-12-26,https://roboride.cc/airports/tll
+VNO,the city center,Welcome Pickups,sedan,3,23.0,EUR,2026-12-26,https://roboride.cc/airports/vno
+STR,the city center,Welcome Pickups,sedan,3,77.0,EUR,2026-12-26,https://roboride.cc/airports/str
+CGN,the city center,Welcome Pickups,sedan,3,56.0,EUR,2026-12-26,https://roboride.cc/airports/cgn
+BRI,the city center,Welcome Pickups,sedan,3,50.0,EUR,2026-12-26,https://roboride.cc/airports/bri
+MCT,the city center,Welcome Pickups,sedan,3,42.0,EUR,2026-12-26,https://roboride.cc/airports/mct
+BGO,the city center,Welcome Pickups,sedan,3,80.0,EUR,2026-12-26,https://roboride.cc/airports/bgo
+RVN,the city center,Welcome Pickups,sedan,3,58.0,EUR,2026-12-26,https://roboride.cc/airports/rvn
+CNX,the city center,Welcome Pickups,sedan,3,12.0,EUR,2026-12-26,https://roboride.cc/airports/cnx
+CEB,the city center,Welcome Pickups,sedan,3,24.0,EUR,2026-12-26,https://roboride.cc/airports/ceb
+MRU,Port Louis,Welcome Pickups,sedan,3,32.8,EUR,2026-12-26,https://roboride.cc/airports/mru
+RUH,the city center,Welcome Pickups,sedan,3,47.0,EUR,2026-12-26,https://roboride.cc/airports/ruh
+JED,the city center,Welcome Pickups,sedan,3,36.0,EUR,2026-12-26,https://roboride.cc/airports/jed
+TLS,the city center,Welcome Pickups,sedan,3,41.0,EUR,2026-12-26,https://roboride.cc/airports/tls
+BIO,the city center,Welcome Pickups,sedan,3,43.0,EUR,2026-12-26,https://roboride.cc/airports/bio
